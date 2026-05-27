@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-05-09T00:24:38.121Z",
-  "vaultRoot": "own-jarvis",
+  "generatedAt": "2026-05-27T05:47:26.523Z",
+  "vaultRoot": "app",
   "counts": {
     "99_Templates": 9,
     "00_Meta": 4,
     "01_Identity": 5,
-    "02_Capabilities": 31,
+    "02_Capabilities": 32,
     "03_Workflows": 14,
     "04_Projects": 15,
     "05_Knowledge": 4,
@@ -13,7 +13,7 @@
     "07_Inbox": 1,
     "_root": 2
   },
-  "total": 90,
+  "total": 91,
   "notes": [
     {
       "path": "99_Templates/daily-note.md",
@@ -410,7 +410,26 @@
       "updated": "2026-05-08",
       "aliases": [],
       "excerpt": "# Connectors  MCP (Model Context Protocol) servers that expose third-party services as tools. Slack, Gmail, Calendar, Linear, Asana, Notion, etc.",
-      "wordCount": 458
+      "wordCount": 469
+    },
+    {
+      "path": "02_Capabilities/connectors/nvidia-api.md",
+      "folder": "02_Capabilities",
+      "slug": "02_Capabilities/connectors/nvidia-api",
+      "title": "NVIDIA API Integration",
+      "type": "capability",
+      "tags": [
+        "capability",
+        "connector",
+        "nvidia",
+        "api",
+        "integration"
+      ],
+      "status": null,
+      "updated": "2026-05-08",
+      "aliases": [],
+      "excerpt": "# NVIDIA API Integration  ## Overview",
+      "wordCount": 229
     },
     {
       "path": "02_Capabilities/integrations/_index.md",

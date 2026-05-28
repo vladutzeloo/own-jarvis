@@ -1,0 +1,3 @@
+## 2024-05-28 - Skip-to-content and specific focus rings
+**Learning:** For this dark-themed glow-heavy app, standard focus rings are invisible or have insufficient contrast. Nav elements and interactive wrappers need explicit, extended focus rings like `focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`. Additionally, a 'Skip to main content' link and appropriate `<main>` container focusing are required for screen readers and keyboard users.
+**Action:** Always include explicit `focus-visible` styles with correct offsets on custom interactive elements, and ensure a skip-to-content link exists that points to an un-styled `<main tabIndex={-1} focus:outline-none>`.

@@ -1,0 +1,3 @@
+## 2024-05-15 - Skip to Content Link
+**Learning:** Adding a "Skip to main content" link to layout wrappers in dark-themed, glow-heavy interfaces like Jarvis Desktop is essential for keyboard users. Extended focus rings (focus-visible:ring-2 focus-visible:ring-offset-2) are necessary for visible contrast against the dark background. Pointing this to a main container with `tabIndex={-1}` and `focus:outline-none` maintains proper keyboard navigation and accessibility standards.
+**Action:** Always include a visually hidden "Skip to main content" link at the top of main layout wrappers that points to the main content area. Always use extended focus rings for focusable elements to ensure visible contrast.

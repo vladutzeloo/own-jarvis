@@ -1,0 +1,3 @@
+## 2026-05-29 - Focus Rings in Dark/Glow UI Themes
+**Learning:** Standard browser focus rings or simple `focus-visible:ring` often have insufficient contrast in dark-themed applications that use glowing elements or elevated dark backgrounds. This makes keyboard navigation extremely difficult for users relying on tab order.
+**Action:** When working on dark-themed interfaces, always explicitly define extended focus rings using `focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg` to guarantee visible contrast against dark backgrounds. Always ensure layout wrappers have a 'Skip to main content' link pointing to a main container with `tabIndex={-1}`.

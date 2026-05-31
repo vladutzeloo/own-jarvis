@@ -1,0 +1,4 @@
+
+## 2026-05-31 - Keyboard Accessibility in Dark Theme & Glow-Heavy UI
+**Learning:** In a dark-themed application with glow effects, default browser focus rings are completely invisible. Explicit focus styling (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) is strictly required for keyboard users to navigate. Furthermore, SPA layouts often trap screen readers and keyboard users without a "Skip to main content" link that focuses a properly indexed main container (`tabIndex={-1}`, `focus:outline-none`).
+**Action:** Always manually apply explicit `focus-visible` offset rings on custom interactive components in dark themes, and ensure standard application layout wrappers always include a functional skip link pointing to a focusable main content area.

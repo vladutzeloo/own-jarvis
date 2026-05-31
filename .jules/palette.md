@@ -1,0 +1,3 @@
+## 2024-05-31 - Keyboard Accessibility in Dark Theme Glow UI
+**Learning:** Adding standard `focus` outlines can clash or remain invisible against dark-themed UIs that use internal glowing effects (`shadow-glow`, etc.). "Skip to main content" links are highly effective for sidestepping heavy sidebar navigation.
+**Action:** Use extended focus rings (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) to guarantee visible contrast on custom interactive elements in glowing dark interfaces. Always bind skip links to an explicitly focusable target (`id="main-content"` with `tabIndex={-1}` and `focus:outline-none`).

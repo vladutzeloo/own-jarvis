@@ -1,0 +1,3 @@
+## 2024-12-06 - Add Skip to Content and Enhance Focus Rings
+**Learning:** In a dark-themed, glow-heavy interface, standard browser focus outlines often blend into the background or existing glow effects, creating an accessibility issue.
+**Action:** Always provide explicit, high-contrast focus rings (e.g., using extended Tailwind styles `focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) on interactive elements like links and buttons. Furthermore, single-page applications heavily reliant on sidebar navigation should provide a "Skip to main content" link to improve keyboard navigation usability.

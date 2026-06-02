@@ -1,0 +1,3 @@
+## 2024-06-02 - Skip to main content links
+**Learning:** Adding a visible 'Skip to main content' link is crucial for keyboard accessibility, especially in complex layouts like dashboards. For dark themes with heavy styling, an off-screen absolutely positioned element that appears on focus with high-contrast outline (`focus-visible:ring-primary focus-visible:ring-offset-bg`) provides the best balance of aesthetics and accessibility. The main container should have `tabIndex={-1}` and `focus:outline-none` so it receives focus programmatically without showing an ugly default focus ring.
+**Action:** Always include a 'skip link' in top-level app layouts, and explicitly manage focus states for the main content area.

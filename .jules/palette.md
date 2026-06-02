@@ -1,0 +1,3 @@
+## 2024-06-02 - Explicit Focus Rings and Skip Links in Dark UI
+**Learning:** In highly stylized, dark-themed UIs with subtle glow effects, default browser focus rings are often invisible or have insufficient contrast. Additionally, sidebars can trap keyboard users. Explicitly styling `focus-visible` states with extended rings (e.g., `ring-2 ring-offset-2 ring-offset-bg`) and adding "Skip to main content" links is critical for keyboard accessibility in these designs.
+**Action:** Always include explicit `focus-visible` styles on custom interactive elements (like `NavLink`) in the Jarvis UI, ensuring sufficient contrast against the dark background. Consistently implement "Skip to main content" links on layout wrappers.

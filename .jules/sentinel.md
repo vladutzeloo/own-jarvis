@@ -1,0 +1,4 @@
+## 2024-06-03 - Vite Content Security Policy Limitations
+**Vulnerability:** Missing Content Security Policy (CSP) allowed potentially unrestricted loading of scripts, images, and network connections.
+**Learning:** Vite relies on inline scripts for HMR and WebSockets (`ws:` / `wss:`) for the dev server connection. Any CSP implemented via `<meta>` tags must include `script-src 'unsafe-inline'` and `connect-src ws: wss:` to prevent breaking HMR during local development. Additionally, `connect-src` and `img-src` must include `https:` to allow necessary external API requests and image loading.
+**Prevention:** When setting up Vite applications, implement a baseline CSP early but ensure exceptions are made for HMR, or rely entirely on server-side CSP configuration during production deployment to avoid needing `unsafe-inline` in the client codebase.

@@ -1,0 +1,4 @@
+## 2025-05-18 - Vite Content Security Policy (CSP) Configuration
+**Vulnerability:** The `apps/jarvis-desktop` application was missing a Content Security Policy (CSP) in `index.html`, leaving it more susceptible to XSS attacks, but standard tight CSP rules would break local development.
+**Learning:** Vite's Hot Module Replacement (HMR) explicitly requires `script-src 'unsafe-inline'` and `connect-src ws: wss:` to function. A default strict CSP will cause local dev server connection failures. Furthermore, when using HTML `<meta>` tags, `X-Content-Type-Options` (nosniff) is ignored and must be handled at the server level.
+**Prevention:** When adding CSP to Vite frontend applications, always ensure dev-specific directives (HMR websockets and inline scripts) are permitted alongside required external resources (`https:` and data URIs for images/fonts) to balance security without breaking the developer experience.

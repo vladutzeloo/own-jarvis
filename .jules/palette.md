@@ -1,0 +1,3 @@
+## 2024-11-20 - Keyboard Accessibility in Dark Glowing Interfaces
+**Learning:** In dark-themed interfaces that heavily utilize glows (like `shadow-glow`), standard focus rings often don't provide sufficient contrast. Additionally, deeply nested navigation requires skip-to-content links for keyboard users to efficiently reach the main view.
+**Action:** Always implement explicit, extended focus rings using `focus-visible:ring-offset-2 focus-visible:ring-offset-bg` in combination with primary ring colors to guarantee visible focus states, and ensure top-level layouts include visually-hidden (until focused) skip links targeting an outlined-suppressed main content container (`tabIndex={-1}`).

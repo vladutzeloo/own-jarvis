@@ -1,0 +1,3 @@
+## 2024-06-06 - Required Extended Focus Rings in Glow Interfaces
+**Learning:** Standard browser focus rings or simple outlines get completely lost in dark-themed, high-glow UI environments (like the Jarvis Desktop `shadow-glow` utility). Accessibility requires high contrast focus indicators, not just outlines.
+**Action:** Always apply extended focus rings (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) to custom interactive elements in this app to guarantee visibility against the dark background. Also, wrapper components should always include a "Skip to main content" link pointing to a focusable container.

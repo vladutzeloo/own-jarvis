@@ -1,0 +1,4 @@
+## 2024-06-07 - Content Security Policy for Vite Applications
+**Vulnerability:** Missing Content Security Policy (CSP) allowed potential XSS and data injection attacks.
+**Learning:** When implementing CSP in a Vite application during local development, specific directives are required to avoid breaking Hot Module Replacement (HMR). `script-src` requires `'unsafe-inline'`, and `connect-src` must include `ws:` and `wss:` to allow WebSocket connections for HMR. Additionally, external assets like fonts require their respective domains in `style-src` and `font-src`.
+**Prevention:** Include these specific directives (`script-src 'unsafe-inline'`, `connect-src ws: wss:`) as a baseline when implementing CSP in Vite projects to ensure development workflows remain functional while maintaining a secure baseline.

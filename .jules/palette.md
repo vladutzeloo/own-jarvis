@@ -1,0 +1,3 @@
+## 2024-06-07 - Ensure visible focus in dark/glow-heavy themes
+**Learning:** In dark-themed applications with many glow effects (like Jarvis Desktop), default focus indicators often lack sufficient contrast and become invisible to users relying on keyboard navigation.
+**Action:** Always use extended focus rings with explicit offsets (e.g., `focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) on all interactive custom elements, and ensure a "Skip to main content" link is provided that appropriately targets a main wrapper with `tabIndex={-1}` to maintain keyboard accessibility standards.

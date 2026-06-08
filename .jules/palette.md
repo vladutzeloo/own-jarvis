@@ -1,0 +1,3 @@
+## 2026-06-08 - Skip to main content in Single Page Applications
+**Learning:** When implementing "Skip to main content" links in a Single Page Application (SPA), it is critical to ensure the target container (e.g., `<main>`) has `tabIndex={-1}` and an explicit `focus:outline-none` class. Without these, focus management fails across re-renders, either trapping focus or introducing confusing visual artifacts (like an unintended focus ring around the entire main area) for keyboard users.
+**Action:** Always verify that skip links target elements that are programmatically focusable (`tabIndex={-1}`) but do not display default focus outlines (`focus:outline-none`) to preserve the intended visual design while maintaining accessibility.

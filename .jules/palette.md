@@ -1,0 +1,3 @@
+## 2024-06-08 - Skip-to-main-content & Focus Styling
+**Learning:** In single-page applications like this one, when implementing 'Skip to main content' functionality, the target `<main>` container requires `tabIndex={-1}` and an explicit `focus:outline-none` class to reliably receive focus without displaying a confusing visual outline. Furthermore, custom interactive elements such as sidebar navigation links require explicit `focus-visible` styling (with extended focus rings) to guarantee clear visibility against dark, glow-heavy themes.
+**Action:** When reviewing or creating new layouts, always add skip links targeting elements with appropriate negative tab indexes, and proactively apply `focus-visible` ring styles to custom links and buttons.

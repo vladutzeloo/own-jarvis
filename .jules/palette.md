@@ -1,0 +1,3 @@
+## 2026-06-09 - Ensure keyboard accessibility for main content in SPAs
+**Learning:** Adding a "Skip to main content" link is critical for keyboard users in Single Page Applications (SPAs). However, the target container (e.g., `<main>`) must have `tabIndex={-1}` and an explicit `focus:outline-none` class. Without `tabIndex={-1}`, the element cannot programmatically receive focus from the link. Without `focus:outline-none`, focusing the element might introduce confusing visual artifacts (like a default focus ring) that disrupt the UI design.
+**Action:** Always verify that main layout components have a "Skip to main content" link, and that the target container correctly manages focus with `tabIndex={-1}` and `focus:outline-none`.

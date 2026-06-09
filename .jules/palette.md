@@ -1,0 +1,3 @@
+## 2024-06-09 - SPA Focus Management with Skip-to-Content Links
+**Learning:** Adding a "Skip to main content" link requires the target container (`<main>`) to have `tabIndex={-1}` and an explicit `focus:outline-none` class. Without this, the browser may not correctly manage focus across re-renders in a Single Page Application (SPA), trapping focus or causing confusing visual artifacts for keyboard users.
+**Action:** When adding skip-to-content accessibility links to SPAs, ensure the target element correctly manages its focus state to guarantee a smooth and accessible experience for keyboard users.

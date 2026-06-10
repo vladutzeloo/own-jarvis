@@ -1,0 +1,4 @@
+## 2024-06-10 - Content Security Policy with Vite HMR
+**Vulnerability:** Missing Content Security Policy (CSP) headers in Vite React applications leaves them vulnerable to XSS and data injection attacks, but strict default policies break Vite's Hot Module Replacement (HMR).
+**Learning:** When implementing CSP via `<meta>` tags in Vite applications, strict policies will block the WebSocket connection necessary for HMR. The CSP must explicitly include `script-src 'unsafe-inline'` and `connect-src ws: wss: https:` to allow Vite's dev server to function properly while still restricting other resources.
+**Prevention:** Always include `ws:` and `wss:` in the `connect-src` directive and allow `'unsafe-inline'` in `script-src` when adding CSP to Vite projects during development, overriding standard strict CSP recommendations that would otherwise break the local development environment.

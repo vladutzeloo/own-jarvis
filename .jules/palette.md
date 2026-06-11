@@ -1,0 +1,3 @@
+## 2024-06-11 - Focus management in SPA Main Containers
+**Learning:** When implementing 'Skip to main content' links in single-page applications, setting `tabIndex={-1}` on the target container (like `<main>`) is necessary to receive programmatic focus, but doing so without providing an explicit `focus:outline-none` style results in confusing visual artifacts (default browser focus rings) when a user activates the skip link, degrading the visual experience.
+**Action:** Always pair `tabIndex={-1}` with `focus:outline-none` on structural layout targets for skip links to maintain keyboard navigation logic without trapping focus or introducing unwanted visual outlines.

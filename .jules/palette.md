@@ -1,0 +1,3 @@
+## 2024-06-12 - Proper 'Skip to main content' configuration for SPAs
+**Learning:** When implementing 'Skip to main content' links in Single Page Applications like React, the target container (e.g., `<main>`) must have `tabIndex={-1}` and explicit focus-outline removal (`focus:outline-none`) to ensure proper focus management when skipping across re-renders without trapping focus or introducing confusing visual artifacts.
+**Action:** Always pair accessibility skip links with a properly configured, focus-managed target container when working on single-page applications.

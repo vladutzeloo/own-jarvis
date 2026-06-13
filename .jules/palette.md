@@ -1,0 +1,3 @@
+## 2026-06-13 - Focus Management in Jarvis SPAs
+**Learning:** Adding a "Skip to main content" link requires setting `tabIndex={-1}` and `focus:outline-none` on the target `<main>` container so it can programmatically receive focus without introducing confusing visual focus rings on the container itself for keyboard users.
+**Action:** Always verify focus rings don't accidentally appear on structural containers like `<main>` after routing or skip-linking.

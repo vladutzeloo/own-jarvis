@@ -1,0 +1,3 @@
+## 2025-06-14 - Skip to Content Links in SPAs
+**Learning:** Adding a generic 'Skip to main content' link that targets a `<main>` container can cause focus trapping or visual artifacts across re-renders in single-page apps like Jarvis Desktop. Also, default browser focus rings may lack sufficient contrast against custom dark themes.
+**Action:** When implementing skip links to un-focusable container elements, always set `tabIndex={-1}` and `focus:outline-none` on the target container to manage focus without artifacts. Additionally, explicitly apply extended focus rings (e.g. `focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) to ensure custom interactive elements remain visible across glow-heavy backgrounds.

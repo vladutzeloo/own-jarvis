@@ -1,0 +1,3 @@
+## 2024-06-14 - Skip to Main Content in Single Page Apps
+**Learning:** When implementing "Skip to main content" links in single-page applications, ensuring the `<main>` container properly manages focus is critical. In visually complex, glow-heavy interfaces, the `<main>` wrapper must have `tabIndex={-1}` and `focus:outline-none` so it can programmatically catch focus without trapping it or introducing confusing visual artifacts for keyboard users.
+**Action:** Always ensure the target container of a skip link has `tabIndex={-1}` and an explicit `focus:outline-none` or equivalent class to maintain proper keyboard navigation and accessibility standards.

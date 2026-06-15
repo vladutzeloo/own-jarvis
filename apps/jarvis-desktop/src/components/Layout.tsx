@@ -21,6 +21,12 @@ export function Layout() {
   const generated = new Date(manifest.generatedAt);
   return (
     <div className="grid min-h-screen grid-cols-[260px_1fr]">
+      <a
+        href="#main-content"
+        className="sr-only focus-visible:not-sr-only focus-visible:absolute focus-visible:z-50 focus-visible:m-4 focus-visible:rounded-md focus-visible:bg-bg-elevated focus-visible:px-4 focus-visible:py-2 focus-visible:text-sm focus-visible:font-medium focus-visible:text-fg focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
+      >
+        Skip to main content
+      </a>
       <aside className="border-r border-border bg-bg-elevated/40 backdrop-blur-sm">
         <div className="sticky top-0 flex h-screen flex-col">
           <div className="flex items-center gap-3 border-b border-border px-6 py-5">
@@ -73,7 +79,7 @@ export function Layout() {
         </div>
       </aside>
 
-      <main className="min-w-0">
+      <main id="main-content" tabIndex={-1} className="min-w-0 focus:outline-none">
         <div className="mx-auto max-w-6xl px-8 py-10">
           <Outlet />
         </div>

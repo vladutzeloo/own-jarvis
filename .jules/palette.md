@@ -1,0 +1,3 @@
+## 2024-06-17 - Keyboard Navigation Focus Ring Visibility in Dark Mode
+**Learning:** Default focus rings in dark-themed applications often fail WCAG contrast requirements. Additionally, implementing 'Skip to main content' links in SPAs requires assigning `tabIndex={-1}` and `focus:outline-none` to the target container to prevent visual artifacts and ensure proper focus management across re-renders without trapping focus.
+**Action:** Always extend standard focus styles with custom colors (e.g., `focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) to guarantee contrast. Always pair SPA anchor links with `-1` tabIndex and outline resets on their targets.

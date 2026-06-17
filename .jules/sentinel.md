@@ -1,0 +1,4 @@
+## 2024-06-17 - Implementing strict CSP with Vite
+**Vulnerability:** Missing Content Security Policy (CSP) headers in the main `index.html` file, leaving the application without baseline defense-in-depth protection against Cross-Site Scripting (XSS) and data exfiltration.
+**Learning:** When adding a CSP to a local Vite development application, strict rules like `script-src 'self'` and `connect-src 'self'` will break Vite's Hot Module Replacement (HMR) because Vite relies on inline scripts and WebSocket connections.
+**Prevention:** To implement CSP effectively in Vite projects without breaking the dev experience, explicitly allow `'unsafe-inline'` for scripts/styles and include `ws: wss:` in `connect-src` to permit HMR WebSockets. These exceptions provide a pragmatic balance between security and developer experience for local development tooling.

@@ -1,0 +1,4 @@
+## 2024-06-18 - Vite Development CSP Requirements
+**Vulnerability:** Adding a strict Content Security Policy (CSP) can inadvertently break Vite's Hot Module Replacement (HMR) and external dependencies if not configured correctly.
+**Learning:** Vite's development server requires specific CSP directives to function. `script-src` must include `'unsafe-inline'`. `connect-src` must include `ws:` and `wss:` to allow HMR WebSocket connections, as well as `https:` to allow external API requests. `img-src` requires `https:` to allow loading external images. `style-src` needs `https://fonts.googleapis.com` and `font-src` needs `https://fonts.gstatic.com` for fonts to load correctly.
+**Prevention:** When adding CSP via `<meta>` tag in single-page applications built with Vite, ensure these specific directives are included to prevent breaking local development and essential functionality.

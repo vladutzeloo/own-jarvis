@@ -1,0 +1,3 @@
+## 2024-05-24 - Added Skip to Main Content Link
+**Learning:** Single Page Applications (SPAs) like Jarvis Desktop re-render without reloading, which can disrupt keyboard focus management. Focus needs to explicitly be passed to the main container, meaning the `<main>` requires `tabIndex={-1}` and `focus:outline-none` so it can receive programmatic focus from the "Skip to main content" link without showing a confusing focus ring itself.
+**Action:** Always include `tabIndex={-1}` and `focus:outline-none` on target wrapper elements for skip links or programmatic routing focus in React applications.

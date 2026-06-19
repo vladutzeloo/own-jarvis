@@ -1,0 +1,3 @@
+## 2024-06-19 - Skip To Content Links in SPAs
+**Learning:** In a Single Page Application (SPA) using React Router, simply adding a standard 'skip to content' link anchored to `#main-content` isn't fully sufficient across complex navigation changes without a page reload. We must explicitly ensure the target `<main>` container explicitly receives `tabIndex={-1}` and `focus:outline-none`. This safely allows programmatic and anchor-based focus without trapping focus or showing a distracting outline ring around the entire main content area when keyboard users jump there.
+**Action:** Always accompany a skip link with an explicitly targetable, non-visually-focused main wrapper element in SPAs to guarantee predictable keyboard navigation.

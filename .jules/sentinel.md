@@ -1,0 +1,4 @@
+## 2025-02-23 - Vite Content Security Policy Requirements
+**Vulnerability:** Missing Content Security Policy (CSP) headers, allowing potential Cross-Site Scripting (XSS) and other code injection attacks.
+**Learning:** When implementing CSP via `<meta>` tag in a Vite + React application, strict default CSPs will break Hot Module Replacement (HMR) and core application functionality. `script-src` must include `'unsafe-inline'` for Vite's internal development scripts, `connect-src` must include `ws: wss:` for HMR websockets and `https:` for API requests, and `img-src` must include `data: https:` for inline and remote images.
+**Prevention:** When adding CSP to modern frontend tooling (like Vite), always audit the development server network activity first and explicitly whitelist local websocket connections (`ws:`, `wss:`) and inline scripts to maintain developer experience without sacrificing production security.

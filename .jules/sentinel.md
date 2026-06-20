@@ -1,0 +1,4 @@
+## 2024-03-20 - Adding Content Security Policy (CSP)
+**Vulnerability:** The application was missing a Content Security Policy (CSP), leaving it vulnerable to Cross-Site Scripting (XSS) attacks by allowing unauthorized scripts and resources to load.
+**Learning:** For a local static site generator / dashboard without a dedicated backend server like Next.js, CSP should be implemented directly within `index.html` via the `<meta http-equiv="Content-Security-Policy">` tag. When using Vite with React, `script-src 'self' 'unsafe-inline'` and `connect-src ws: wss:` are required for HMR to work during local development.
+**Prevention:** Implement a CSP by default for all new frontend projects as a baseline defense-in-depth measure. Ensure required external resources (e.g., Google Fonts) are explicitly allowed in the policy.

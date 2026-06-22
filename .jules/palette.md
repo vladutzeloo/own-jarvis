@@ -1,0 +1,3 @@
+## 2024-06-22 - Skip to main content links in Single Page Applications
+**Learning:** When adding 'Skip to main content' accessibility links in single-page applications like Jarvis Desktop, the target container (e.g., `<main>`) must have `tabIndex={-1}` and an explicit `focus:outline-none` class. Without these, focus management fails across re-renders or creates confusing visual artifacts for keyboard users.
+**Action:** Always add `tabIndex={-1}` and `focus:outline-none` to the `<main>` or target container when implementing skip links in React applications.

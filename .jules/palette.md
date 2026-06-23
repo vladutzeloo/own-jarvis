@@ -1,0 +1,3 @@
+## 2025-06-23 - Added "Skip to main content" link for keyboard navigation
+**Learning:** In single-page applications like `jarvis-desktop`, adding a "Skip to main content" link isn't just about visually hiding an anchor. The target main container must have `tabIndex={-1}` and an explicit `focus:outline-none` class to reliably accept programmatic focus without showing a confusing focus ring for keyboard users, since the main element itself isn't intrinsically focusable.
+**Action:** Always pair "skip to content" links with a `<main tabIndex={-1} className="focus:outline-none">` target container when building or improving layouts to ensure keyboard navigation works consistently without creating visual artifacts.

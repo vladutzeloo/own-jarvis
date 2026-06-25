@@ -1,0 +1,3 @@
+## 2024-06-25 - Skip to Content Implementation in SPAs
+**Learning:** In standard single-page applications (like React Router), 'Skip to main content' links often fail to effectively move focus if the target `<main>` container is not focusable. Simply anchoring to the ID is insufficient for keyboard users because subsequent `Tab` keypresses will resume from the top of the document rather than inside the main content area.
+**Action:** Always combine the target anchor ID (e.g., `#main-content`) with `tabIndex={-1}` on the target container. Additionally, explicitly apply a `focus:outline-none` class to this container to prevent visually jarring browser default focus rings when the invisible container receives focus.

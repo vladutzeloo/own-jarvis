@@ -1,0 +1,3 @@
+## 2024-06-26 - SPA Focus Management in React Router
+**Learning:** In a single-page application built with React Router, a simple internal anchor link like "Skip to main content" correctly shifts scrolling, but can fail to logically move the browser's programmatic focus if the target container isn't explicitly configured to receive it. Keyboard users tab sequence can easily get stuck.
+**Action:** When adding skip links targeting semantic wrappers (like `<main>`), ensure the target element explicitly defines `tabIndex={-1}` and `focus:outline-none`. This safely allows programmatic focus to jump to the wrapper without trapping focus or showing confusing visual artifacts.

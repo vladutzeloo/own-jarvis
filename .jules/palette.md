@@ -1,0 +1,5 @@
+## 2024-06-27 - SPA Focus Management and Dark Mode Accessibility
+
+**Learning:** When implementing "Skip to main content" links in Single Page Applications (like Jarvis Desktop), the target container (e.g., `<main>`) must explicitly have `tabIndex={-1}` and a `focus:outline-none` utility class. Without these, focus management across re-renders can trap focus or introduce confusing, persistent visual artifacts around the entire main area for keyboard users, breaking the navigation flow. Furthermore, in dark-themed, glow-heavy interfaces, standard focus rings often lack sufficient contrast; extended focus rings (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) are critical to guarantee visible contrast against dark backgrounds.
+
+**Action:** Always ensure any focus target wrapper for skip links or programmatic focus shifts in SPAs receives `tabIndex={-1}` and `focus:outline-none`. For custom interactive elements in dark-mode themes, consistently apply the extended `focus-visible` offset pattern to ensure the focus state is clearly distinguishable from ambient glow effects.

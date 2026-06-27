@@ -1,0 +1,3 @@
+## 2024-05-18 - Essential Keyboard Navigation in Layout
+**Learning:** Adding a "Skip to main content" link and improving focus visibility in the primary sidebar layout requires special attention to the main content container. Setting `tabIndex={-1}` and `focus:outline-none` on the main wrapper is crucial for preventing confusing visual focus artifacts while properly handling focus shifts for screen reader compatibility during skip-navigation.
+**Action:** Always ensure that layout wrappers meant as bypass block targets include an explicit `tabIndex={-1}` to manage programmatic focus without interfering with visual expectations or trapping keyboard users.

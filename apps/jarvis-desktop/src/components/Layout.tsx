@@ -20,8 +20,15 @@ const NAV = [
 export function Layout() {
   const generated = new Date(manifest.generatedAt);
   return (
-    <div className="grid min-h-screen grid-cols-[260px_1fr]">
-      <aside className="border-r border-border bg-bg-elevated/40 backdrop-blur-sm">
+    <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:px-4 focus:py-2 focus:bg-bg-elevated focus:text-fg focus:rounded-md focus:border focus:border-border focus:top-4 focus:left-4 focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-bg font-medium transition-all"
+      >
+        Skip to main content
+      </a>
+      <div className="grid min-h-screen grid-cols-[260px_1fr]">
+        <aside className="border-r border-border bg-bg-elevated/40 backdrop-blur-sm">
         <div className="sticky top-0 flex h-screen flex-col">
           <div className="flex items-center gap-3 border-b border-border px-6 py-5">
             <div className="relative grid h-9 w-9 place-items-center rounded-lg border border-border bg-bg shadow-glow">
@@ -73,11 +80,12 @@ export function Layout() {
         </div>
       </aside>
 
-      <main className="min-w-0">
-        <div className="mx-auto max-w-6xl px-8 py-10">
-          <Outlet />
-        </div>
-      </main>
-    </div>
+        <main id="main-content" tabIndex={-1} className="min-w-0 focus:outline-none">
+          <div className="mx-auto max-w-6xl px-8 py-10">
+            <Outlet />
+          </div>
+        </main>
+      </div>
+    </>
   );
 }

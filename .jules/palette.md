@@ -1,0 +1,3 @@
+## 2024-07-01 - Skip link focus management in SPAs
+**Learning:** When adding "Skip to main content" links in Single Page Applications (like React/Vite), it's critical to give the target main container a `tabIndex={-1}` and `focus:outline-none`. This ensures the keyboard focus programmatically jumps over the sidebar nav and lands precisely on the main content area without displaying an ugly browser default focus ring on the entire page wrapper.
+**Action:** Always pair "Skip to main content" links with a strictly managed, invisible focus target (`tabIndex={-1} focus:outline-none`) on the layout's `<main>` element to guarantee keyboard accessibility works seamlessly across client-side route changes.

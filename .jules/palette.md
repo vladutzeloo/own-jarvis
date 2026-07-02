@@ -1,0 +1,3 @@
+## 2026-07-02 - Dark Theme Focus Rings & Skip Links
+**Learning:** In dark-themed, glow-heavy interfaces (like Jarvis Desktop), standard browser focus rings lack enough contrast and are often invisible. Additionally, implementing "Skip to main content" links requires explicitly setting `tabIndex={-1}` and `focus:outline-none` on the target container to prevent visual artifacts when the container receives programmatic focus.
+**Action:** Always use extended focus rings (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) on interactive elements, and pair skip links with properly styled target containers to maintain accessibility without compromising aesthetics.

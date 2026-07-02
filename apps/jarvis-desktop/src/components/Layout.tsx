@@ -21,6 +21,12 @@ export function Layout() {
   const generated = new Date(manifest.generatedAt);
   return (
     <div className="grid min-h-screen grid-cols-[260px_1fr]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-bg-elevated focus:px-4 focus:py-2 focus:font-semibold focus:text-primary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-bg"
+      >
+        Skip to main content
+      </a>
       <aside className="border-r border-border bg-bg-elevated/40 backdrop-blur-sm">
         <div className="sticky top-0 flex h-screen flex-col">
           <div className="flex items-center gap-3 border-b border-border px-6 py-5">
@@ -45,7 +51,7 @@ export function Layout() {
                     end={end}
                     className={({ isActive }) =>
                       cn(
-                        "group flex items-center gap-3 rounded-md px-3 py-2 font-medium transition-colors",
+                        "group flex items-center gap-3 rounded-md px-3 py-2 font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg",
                         "text-fg-muted hover:bg-bg-subtle hover:text-fg",
                         isActive &&
                           "bg-bg-subtle text-fg ring-1 ring-primary/40 shadow-glow"
@@ -73,7 +79,7 @@ export function Layout() {
         </div>
       </aside>
 
-      <main className="min-w-0">
+      <main id="main-content" tabIndex={-1} className="min-w-0 focus:outline-none">
         <div className="mx-auto max-w-6xl px-8 py-10">
           <Outlet />
         </div>

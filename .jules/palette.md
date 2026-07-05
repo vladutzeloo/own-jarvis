@@ -1,0 +1,3 @@
+## 2024-12-09 - Accessible Skip Links & Glow-heavy Focus States
+**Learning:** In dark-themed interfaces with heavily styled or glowing elements, default browser focus rings may become invisible or clash with existing effects. Additionally, dynamically inserted skip-to-content links in SPAs can cause layout shifts when brought into focus if not positioned absolutely.
+**Action:** Always use absolute/fixed positioning (`focus:absolute`) for skip links, and set target containers (like `<main>`) to `tabIndex={-1}` with `focus:outline-none`. Enforce extended focus rings with explicit offset (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) on interactive components to guarantee visibility against dark backgrounds.

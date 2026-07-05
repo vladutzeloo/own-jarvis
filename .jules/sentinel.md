@@ -1,0 +1,4 @@
+## 2024-05-19 - CSP Implementation for Vite Applications
+**Vulnerability:** XSS and resource loading risks due to missing Content Security Policy (CSP).
+**Learning:** When implementing CSP for Vite static applications via `<meta>` tags, HMR requires `script-src 'unsafe-inline'` and `connect-src ws: wss:`. External assets like Google Fonts must be explicitly allowed (`style-src` and `font-src`). `connect-src` and `img-src` need `https:` for APIs and image fetching. CSP changes must be tested with `playwright` attached to console listeners since static checks (`build`, `typecheck`) do not catch runtime CSP violations.
+**Prevention:** Always include CSP headers with appropriate HMR directives for new Vite front-ends. Avoid locking down `connect-src` completely in local development to preserve HMR functionality. Use Playwright to enforce dynamically checking for console errors on Vite dev/preview servers.

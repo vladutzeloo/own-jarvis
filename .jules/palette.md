@@ -1,0 +1,4 @@
+## 2024-07-06 - Single Page Application Focus Management and Skip Links
+**Learning:** In a single-page application like Jarvis Desktop, adding a simple skip-to-content link is necessary for keyboard navigation, but managing focus requires special attention. To prevent layout shifts on focus, absolute or fixed positioning must be used. Additionally, explicitly managing the focus programmatically onto the target container (e.g. `<main>` element) by giving it a `tabIndex={-1}` and `focus:outline-none` is crucial. Otherwise, keyboard navigation fails to correctly route users past navigation elements upon clicking the skip link, leaving them stranded.
+
+**Action:** Always implement a 'Skip to main content' link with `absolute` positioning, and explicitly apply `tabIndex={-1}` and `focus:outline-none` to the `<main>` container whenever building or updating layout shells.

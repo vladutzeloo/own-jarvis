@@ -1,0 +1,4 @@
+## 2026-07-06 - Implement Content Security Policy in Vite App
+**Vulnerability:** Missing Content Security Policy (CSP) headers leaving the application susceptible to cross-site scripting (XSS) and unauthorized resource loading.
+**Learning:** When implementing a strict CSP for a Vite-based single-page application using `<meta>` tags, specific directives (`script-src 'unsafe-inline'`, `connect-src ws: wss:`) are necessary during development to prevent breaking Vite's Hot Module Replacement (HMR). Additionally, external assets like Google Fonts require explicit allowances in `style-src` and `font-src`. Note that `<meta>` CSP does not support report-only mode or frame-ancestors.
+**Prevention:** Always integrate CSP early in the development lifecycle of Vite applications, ensuring development necessities like HMR and external asset domains are explicitly allowlisted, and verify via browser console monitoring to catch unexpected blockages.

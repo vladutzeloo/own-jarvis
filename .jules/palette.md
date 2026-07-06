@@ -1,0 +1,3 @@
+## 2023-07-06 - Layout Keyboard Navigation & Skip Links
+**Learning:** Adding skip links to single-page applications requires programmatic focus management on layout wrappers, or sighted keyboard users may get trapped or experience confusing visual artifacts. Relying solely on `href="#id"` doesn't work well across SPA navigation events.
+**Action:** Always ensure target containers for skip links (like `<main>`) have `tabIndex={-1}` and `focus:outline-none` when adding `focus:absolute` skip navigation in SPAs. Also ensure layout wrappers implement explicit `focus-visible` styles (`focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg`) to maintain visibility on glow-heavy dark modes.

@@ -1,0 +1,4 @@
+## 2026-07-07 - Missing Content Security Policy (CSP)
+**Vulnerability:** The application lacks a Content Security Policy (CSP), leaving it vulnerable to Cross-Site Scripting (XSS) and data injection attacks.
+**Learning:** Purely client-side applications (like Vite/React) are highly dependent on frontend defense layers since server-side protections aren't applicable. Implementing a strict CSP is the primary defense against XSS here. However, strict CSPs can easily break development environments (like Vite's HMR) if `script-src 'unsafe-inline'` and `connect-src ws: wss:` aren't explicitly allowed.
+**Prevention:** Include a comprehensive CSP by default in the `index.html` of all static frontend applications, ensuring both production security and local development compatibility are balanced from the start.

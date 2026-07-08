@@ -1,0 +1,3 @@
+## 2026-07-08 - SPA Focus Management and Skip Links
+**Learning:** In SPAs, simply adding a "Skip to main content" link isn't enough; absolute or fixed positioning on focus must be used to prevent layout shifts. Additionally, the target container must have `tabIndex={-1}` and `focus:outline-none` to guarantee proper programmatic focus management across re-renders without confusing sighted keyboard users.
+**Action:** Always verify keyboard accessibility manually by pressing 'Tab' and ensuring hidden focusable elements trigger the correct visual states and behavior without unintended layout artifacts.
